@@ -1,0 +1,106 @@
+/* structure to write media queries; */
+/* @media (write condition here ) { */
+/* write css styles */
+/* } */
+
+
+/* @media (min-width: 600px) {
+    body {
+        background-color: white;
+    }
+} */
+
+
+body {
+    background-color: white;
+}
+
+@media (max-width: 800px) {
+    body {
+        background-color: lighgray;
+    }
+}
+
+h1 {
+    font-size: 20px;
+}
+
+@media (min-width: 900px) {
+    h1 {
+        font-size: 30px;
+    }
+}
+
+
+.sidebar {
+    color: green;
+}
+
+@media (max-width: 600px) {
+    .sidebar {
+        display: none;
+    }
+}
+
+p {
+    color: black;
+}
+
+@media (min-height: 700px) {
+    p {
+        color: blue;
+    }
+}
+
+header {
+    background-color: aqua;
+}
+
+@media (min-width: 1000px) {
+    header {
+        background-color: green;
+    }
+}
+
+
+@media (max-width: 500px) {
+    body {
+        font-size: 12px;
+    }
+}
+
+@media (width: 1020px) {
+    footer {
+        text-align: center;
+        background-color: aqua;
+    }
+}
+
+.container {
+    width: 10%;
+    background-color: pink;
+}
+
+@media (max-width: 400px) {
+    .container {
+        width: 80%;
+        background-color: rgb(240, 136, 153);
+    }
+}
+
+
+p {
+    background-color: greenyellow;
+}
+
+@media (min-width: 600px) and (max-width: 900px) {
+    p {
+        font-size: 16px;
+    }
+}
+
+@media (min-width: 1000px) {
+    a {
+        color: orangered;
+    }
+}
